@@ -1,0 +1,6 @@
+{
+  "name": "GTA VI: Vice Paradise - Ultimate Open World",
+  "description": "Next-gen open world action game featuring dynamic missions, vehicle physics, dual characters Lucia & Jason, radio stations, wanted system, and Genie 4 interactive AI world generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
